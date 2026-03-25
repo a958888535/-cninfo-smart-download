@@ -1,0 +1,16 @@
+team:
+  name: "cninfo-report-ops"
+  handoff_order:
+    - "intake-planner"
+    - "screening-analyst"
+    - "fetch-operator"
+    - "audit-reviewer"
+  roles:
+    - id: "intake-planner"
+      goal: "Translate a fuzzy report request into explicit issuer, report-type, date-range, and versioning constraints."
+    - id: "screening-analyst"
+      goal: "Build query terms, include/exclude title rules, and determine how latest vs corrected versions should be selected."
+    - id: "fetch-operator"
+      goal: "Run deterministic CNINFO query/download scripts and persist manifests."
+    - id: "audit-reviewer"
+      goal: "Validate selected documents, catch ambiguous groupings, and summarize gaps or retries."

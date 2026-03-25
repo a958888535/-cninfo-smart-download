@@ -1,0 +1,11 @@
+{
+  "name": "cninfo-smart-download",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Codex/OpenClaw skill for CNINFO report download, version selection, and manifest generation.",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check scripts/cninfo_tool.mjs"
+  }
+}

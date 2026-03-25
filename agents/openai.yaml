@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cninfo Smart Download"
+  short_description: "Batch download and smart-filter CNINFO reports"
+  default_prompt: "Use $cninfo-smart-download to find, filter, and download the latest or corrected CNINFO reports."
